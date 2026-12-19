@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merapi Dawn Patrol — 12 Sorties Over an Erupting Volcano</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 L16 6 L30 26 Z' fill='%23e86a2a'/%3E%3Ccircle cx='16' cy='9' r='3' fill='%23ffd166'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Merapi Dawn Patrol flight game canvas"></canvas>
+  <div id="touchpad" aria-hidden="true">
+    <button data-hold="left" type="button">◀ bank</button>
+    <button data-hold="climb" type="button">▲ climb</button>
+    <button data-hold="sink" type="button">▼ sink</button>
+    <button data-hold="right" type="button">bank ▶</button>
+    <button data-hold="power" type="button">throttle +</button>
+    <button data-hold="idle" type="button">throttle −</button>
+    <button data-tap="action" type="button">DROP / ACT</button>
+    <button data-tap="assist" type="button">assist</button>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
